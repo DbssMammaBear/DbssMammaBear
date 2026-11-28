@@ -37,4 +37,4 @@ Atualmente estou construindo minha base sólida em desenvolvimento web e sistema
 ---
 
 ### 📫 Onde me encontrar
-*Em breve adicionarei meu LinkedIn aqui!*
+*Em breve meu LinkedIn aqui!*
